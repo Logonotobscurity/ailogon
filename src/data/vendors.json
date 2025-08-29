@@ -1,0 +1,27 @@
+
+{
+    "vendors": [
+        {
+            "icon": "Network",
+            "title": "Integrations",
+            "description": "Connect your favorite tools and platforms to extend the power of Logon AI. Seamlessly integrate with CRMs, ERPs, and more."
+        },
+        {
+            "icon": "Handshake",
+            "title": "Service Providers",
+            "description": "Work with our certified partners to implement, customize, and manage your AI solutions. Find experts in your industry."
+        },
+        {
+            "icon": "Store",
+            "title": "API Marketplace",
+            "description": "Discover, test, and integrate third-party APIs to bring new data sources and capabilities to your agents."
+        },
+        {
+            "icon": "Building",
+            "title": "Enterprise",
+            "description": "Custom solutions, dedicated support, and enterprise-grade security for large organizations. Learn more about our enterprise offerings."
+        }
+    ]
+}
+
+    

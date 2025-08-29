@@ -1,0 +1,43 @@
+
+import type {NextConfig} from 'next';
+
+const nextConfig: NextConfig = {
+  /* config options here */
+  typescript: {
+    ignoreBuildErrors: true,
+  },
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'placehold.co',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'picsum.photos',
+        port: '',
+        pathname: '/**',
+      },
+    ],
+  },
+  experimental: {
+    turbopack: {
+      externals: ['handlebars'],
+    },
+  },
+   webpack: (
+    config,
+    { isServer }
+  ) => {
+    // Exclude handlebars from being processed by webpack for production builds
+    config.externals.push('handlebars');
+    return config
+  },
+};
+
+export default nextConfig;

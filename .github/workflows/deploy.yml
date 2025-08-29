@@ -1,0 +1,22 @@
+name: Deploy to External Repository
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+
+      - name: Push to external repository
+        env:
+          EXTERNAL_REPO_PAT: ${{ secrets.EXTERNAL_REPO_PAT }}
+        run: |
+          git remote add ailogon https://Logonotobscurity:$EXTERNAL_REPO_PAT@github.com/Logonotobscurity/ailogon.git
+          git push ailogon main

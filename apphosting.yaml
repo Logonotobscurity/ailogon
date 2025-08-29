@@ -1,0 +1,26 @@
+# Settings to manage and configure a Firebase App Hosting backend.
+# https://firebase.google.com/docs/app-hosting/configure
+
+# The command to start your application.
+# The following command is a sample for a Next.js application.
+# You may need to update this to match your application.
+# https://firebase.google.com/docs/app-hosting/configure-backend#start-script
+start: npm run start
+
+runConfig:
+  # Increase this value if you'd like to automatically spin up
+  # more instances in response to increased traffic.
+  maxInstances: 1
+  # Pass secrets to your application using the following syntax.
+  # These secrets will be created for you in Google Secret Manager.
+  # The value of the secret will be the value of the environment variable set in your .env file.
+  secrets:
+    - secret: GEMINI_API_KEY
+      environmentVariable: GEMINI_API_KEY
+
+# The following environment variables are just examples.
+# You can add as many as you need.
+# https://firebase.google.com/docs/app-hosting/configure-backend#environment-variables
+#
+# environmentVariables:
+#   LOG_LEVEL: info
