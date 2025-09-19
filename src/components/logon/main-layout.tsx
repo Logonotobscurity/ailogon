@@ -34,8 +34,7 @@ export function MainLayout() {
     if (initialMessage && messages.length === 1) {
       speak(initialMessage.content);
     }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [messages, speak]);
 
   return (
     <div className="flex flex-col h-screen bg-background text-foreground overflow-hidden">
